@@ -327,3 +327,22 @@ footer .footer-links a:hover {
 .project-media .demo-gif {
   width: 200px;
 }
+
+/* Featured project (Discovery Project): big media on top, text below */
+.project.featured {
+  flex-direction: column;
+  align-items: center;
+}
+
+.project.featured .project-media img {
+  width: 600px;
+  max-width: 100%;
+}
+
+.project.featured .project-media .demo-gif {
+  width: 320px;
+}
+
+.project.featured > div:last-child {
+  max-width: 760px;
+}
