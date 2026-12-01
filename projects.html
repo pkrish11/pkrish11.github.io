@@ -32,24 +32,43 @@
       <div>
         <h3>Microcontroller Powered Photogate</h3>
         <p class="project-meta">ECE 1100 Discovery Project, Georgia Tech &middot; Fall 2026</p>
+        <h4>Project Idea</h4>
         <p>
-          For my ECE 1100 Discovery Project, I built a custom photogate using an LED, a
-          photoresistor and an ESP32. A push-button arms the gate. When armed, it calibrates itself
-          to the ambient light and then watches for anything that breaks the light beam between
-          the LED and the sensor. When something crosses the beam, the ESP32 timestamps the moment
-          with its internal clock and sends it to a laptop over serial (USB). A green LED lights
-          up to show that the gate has detected something.
+          For my ECE 1100 Discovery Project, my goal was to design a do-it-yourself version of the
+          laser timing gates used at sporting events. I originally planned to use ultrasonic
+          sensors to detect when an athlete crosses each gate, connected to ESP32 microcontrollers
+          that would record the time of each crossing and send it to a laptop. The main challenges
+          I expected were keeping the sensors calibrated and accurate across different
+          environments, and synchronizing the timing data from two separate ESP32s.
         </p>
+        <h4>Project Progress</h4>
+        <p>
+          Because of time and cost constraints, I was unable to source the ultrasonic sensors, so
+          I pivoted to building a photogate instead, using an LED, a photoresistor and an ESP32. A
+          push-button arms the gate. When armed, it calibrates itself to the ambient light and
+          then watches for anything that breaks the light beam between the LED and the sensor.
+          When something crosses the beam, the ESP32 timestamps the moment with its internal clock
+          and sends it to a laptop over serial (USB). A green LED lights up to show that the gate
+          has detected something.
+        </p>
+        <h4>Project Outcome</h4>
+        <p>
+          I achieved my goal of building a gate that calibrates itself to different ambient light
+          environments and reliably detects and timestamps each crossing. I plan to keep working
+          on this project. The next step is to build a second gate and have the two ESP32s
+          synchronize with each other and communicate with a laptop over Wi-Fi, so that together
+          they work as a timing system for sprints.
+        </p>
+        <h4>Learnings</h4>
         <p>
           The project gave me hands-on experience with real ECE skills: breadboarding, circuit
           prototyping and programming a microcontroller in the Arduino IDE. I also used circuit
           analysis from my coursework. For example, I built a voltage divider so the ESP32 could
-          measure the photoresistor's resistance. Most of all, I learned how a design really comes
-          together, from prototyping to debugging to a working final product.
-        </p>
-        <p>
-          Next, I plan to build a pair of these gates that talk to each other over Wi-Fi, so they
-          can work together as a timing system for sprints.
+          measure the photoresistor's resistance. I learned how a design really comes together,
+          from prototyping to debugging to a working final product, and how to adapt a plan when
+          parts or time run short. Overall, I learned that I enjoy designing and building embedded
+          systems, and the project helped me identify robotics and autonomous systems as one of
+          the ECE threads I plan to pursue.
         </p>
         <p class="skills"><strong>Skills:</strong> ESP32 / Arduino programming, breadboarding, circuit prototyping, circuit analysis, debugging</p>
       </div>
