@@ -45,8 +45,12 @@
         <p>
           Because of time and cost constraints, I was unable to source the ultrasonic sensors, so
           I pivoted to building a photogate instead, using an LED, a photoresistor and an ESP32. A
-          push-button arms the gate. When armed, it calibrates itself to the ambient light and
-          then watches for anything that breaks the light beam between the LED and the sensor.
+          push-button arms the gate. When the system starts up, it calibrates itself to the
+          ambient light by briefly measuring the photoresistor's resistance twice, once with the
+          LED off and once with it on. This tells the gate what "beam blocked" and "beam clear"
+          look like in that particular room or outdoor setting, so it can tell the two apart
+          reliably. Once armed, it watches for anything that breaks the light beam between the
+          LED and the sensor.
           When something crosses the beam, the ESP32 timestamps the moment with its internal clock
           and sends it to a laptop over serial (USB). A green LED lights up to show that the gate
           has detected something.
