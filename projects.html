@@ -25,21 +25,33 @@
     <h2 class="section-header">Current</h2>
 
     <div class="project">
+      <div class="project-media">
+        <img src="images/photogate.jpg" alt="Photogate circuit on a breadboard with an ESP32, LED, photoresistor, and push-button">
+        <img class="demo-gif" src="images/photogate-demo.gif" alt="Demo: a finger passes between the LED and photoresistor and the green detection LED lights up">
+      </div>
       <div>
-        <h3>ECE 1100 Discovery Project: Ultrasound Timing System for Sports <span class="badge">Proposal</span></h3>
-        <p class="project-meta">ECE 1100, Georgia Tech &middot; Fall 2026</p>
+        <h3>Microcontroller Powered Photogate</h3>
+        <p class="project-meta">ECE 1100 Discovery Project, Georgia Tech &middot; Fall 2026</p>
         <p>
-          For my ECE 1100 Discovery Project, I am building a low-cost, do-it-yourself version of
-          the laser timing gates used at sporting events. The system uses two ultrasonic sensors,
-          each paired with an ESP32 microcontroller, to detect when an athlete passes each point
-          and measure the time between the two crossings. The ESP32s communicate with each other
-          and send the results to a computer. The sensors will sit on 3D-printed tripod-style
-          stands, with a reflecting surface opposite each sensor to bounce the ultrasound signal
-          back. My goal is a system that measures split times to within 0.1 seconds, sends the
-          data to a computer, and works reliably outdoors. I am building it with soldering
-          equipment and components from Georgia Tech's Hive Makerspace.
+          For my ECE 1100 Discovery Project, I built a custom photogate using an LED, a
+          photoresistor and an ESP32. A push-button arms the gate. When armed, it calibrates itself
+          to the ambient light and then watches for anything that breaks the light beam between
+          the LED and the sensor. When something crosses the beam, the ESP32 timestamps the moment
+          with its internal clock and sends it to a laptop over serial (USB). A green LED lights
+          up to show that the gate has detected something.
         </p>
-        <p class="skills"><strong>Skills:</strong> Microcontroller programming (ESP32), circuit design and building, 3D printing</p>
+        <p>
+          The project gave me hands-on experience with real ECE skills: breadboarding, circuit
+          prototyping and programming a microcontroller in the Arduino IDE. I also used circuit
+          analysis from my coursework. For example, I built a voltage divider so the ESP32 could
+          measure the photoresistor's resistance. Most of all, I learned how a design really comes
+          together, from prototyping to debugging to a working final product.
+        </p>
+        <p>
+          Next, I plan to build a pair of these gates that talk to each other over Wi-Fi, so they
+          can work together as a timing system for sprints.
+        </p>
+        <p class="skills"><strong>Skills:</strong> ESP32 / Arduino programming, breadboarding, circuit prototyping, circuit analysis, debugging</p>
       </div>
     </div>
 

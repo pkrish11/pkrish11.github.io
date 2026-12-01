@@ -314,3 +314,16 @@ footer .footer-links a:hover {
 .publications li {
   margin-bottom: 10px;
 }
+
+/* Photo + demo GIF stacked on the left of a project */
+.project-media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.project-media .demo-gif {
+  width: 200px;
+}
